@@ -4,14 +4,34 @@ Minecraft **1.20.1** modpack (Forge 47.4.28) with about 270 mods.
 
 ## ⬇️ Download
 
-**[Click here to download SibsGreatHorizon.zip](https://github.com/jackscoding1/sibs-great-horizon/releases/latest/download/SibsGreatHorizon.zip)**
+| Version | Who it's for | Download |
+|---|---|---|
+| **Full** | Strong PCs: shaders, Distant Horizons, all the eye candy | **[SibsGreatHorizon.zip](https://github.com/jackscoding1/sibs-great-horizon/releases/latest/download/SibsGreatHorizon.zip)** |
+| **Potato** 🥔 | Weaker PCs (e.g. Ryzen 5 3600X + RTX 3050, one RAM stick) | **[SibsGreatHorizon-Potato.zip](https://github.com/jackscoding1/sibs-great-horizon/releases/latest/download/SibsGreatHorizon-Potato.zip)** |
+
+Both versions have the **same gameplay mods**, so Full and Potato players can play together in the same world.
+
+### What the Potato version removes (all client-side visuals only)
+- Shaders, Oculus, Distant Horizons (+ Turbo)
+- Entity Model/Texture Features, Fresh Animations, emissive texture packs
+- Visual/ambient effects: Visuality, Particle Rain, Falling Leaves, Rustling Leaves, Better Clouds, Blur, Dynamic Lights, ImmersiveThunder, Ambient Environment, Vivacity
+- Sound Physics Remastered, Presence Footsteps, Drip Sounds
+- Skin Layers 3D, Not Enough Animations, HiResShot
+
+It also starts with lighter settings: render distance 8, simulation distance 6, Fast graphics, minimal particles, no entity shadows and a 60 FPS cap.
 
 ## How to install (CurseForge app)
 
 1. Install the [CurseForge app](https://www.curseforge.com/download/app) if you don't have it.
 2. Open it and go to **Minecraft**.
-3. Click **Create Custom Profile**, then click **Import** and pick the `SibsGreatHorizon.zip` you downloaded.
+3. Click **Create Custom Profile**, then click **Import** and pick the zip you downloaded.
    Don't unzip it first.
 4. Wait while CurseForge downloads all the mods, then hit **Play**.
 
-Give Minecraft at least 6–8 GB of RAM: in CurseForge, go to **Settings → Minecraft → Java Settings**.
+### RAM setting (important!)
+In CurseForge, go to **Settings → Minecraft → Java Settings → Allocated Memory**:
+- 8 GB of RAM in the PC → set **5 GB** (5120 MB)
+- 16 GB of RAM in the PC → set **7–8 GB**
+- 32 GB of RAM in the PC → set **8–10 GB**
+
+To check how much RAM a PC has: press **Ctrl + Shift + Esc**, open **Performance → Memory**, and look at the number at the top right.
