@@ -33,7 +33,10 @@ It also starts with lighter settings: render distance 8, simulation distance 6, 
 2. Open it and go to **Minecraft**.
 3. Click **Create Custom Profile**, then click **Import** and pick the zip you downloaded.
    Don't unzip it first.
-4. Wait while CurseForge downloads all the mods, then hit **Play**.
+4. **Keep the CurseForge window open and in front** while it downloads all the mods. It can stall if you minimize it or switch to another window. When the profile shows up and the mods are all there, hit **Play**.
+5. *(Optional)* To get the profile picture, download [horizon.png](https://github.com/jackscoding1/sibs-great-horizon/raw/main/horizon.png), click the **⋮** on the profile, choose **Edit profile**, and pick the image.
+
+**Updating:** when there's a new version, download the zip again from the same link and import it. Then delete the old profile.
 
 ### RAM setting (important!)
 In CurseForge, go to **Settings → Minecraft → Java Settings → Allocated Memory**:
