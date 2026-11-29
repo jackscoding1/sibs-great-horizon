@@ -11,6 +11,13 @@ Minecraft **1.20.1** modpack (Forge 47.4.28) with about 270 mods.
 
 Both versions have the **same gameplay mods**, so Full and Potato players can play together in the same world.
 
+### Playing together (Essential)
+Both versions include the **Essential** mod. To play together:
+1. One person opens their single-player world, clicks the **Essential "Host world"** button in the pause menu, and invites the others.
+2. Everyone else accepts the invite from Essential's friends/notifications menu.
+
+Each player logs in to Essential with their own Microsoft account the first time it starts.
+
 ### What the Potato version removes (all client-side visuals only)
 - Shaders, Oculus, Distant Horizons (+ Turbo)
 - Entity Model/Texture Features, Fresh Animations, emissive texture packs
