@@ -75,9 +75,9 @@ A small Minecraft **26.3** building modpack (Fabric 0.20.1) with 26 mods, resour
 2. Open it and go to **Minecraft**.
 3. Click **Create Custom Profile**, then click **Import** and pick the zip you downloaded. Don't unzip it first.
 4. **Keep the CurseForge window open and in front** while it downloads the mods.
-5. **Add Axiom.** CurseForge only has Axiom up to Minecraft 26.2, and that version crashes on 26.3, so the 26.3 version has to be added by hand:
-   - Download **Axiom for 26.3** from [axiom.moulberry.com](https://axiom.moulberry.com/) (it's the official site from Moulberry, the same person who uploads it to CurseForge).
+5. **Add Axiom** (one extra download). CurseForge only has Axiom up to Minecraft 26.2, which crashes on 26.3:
+   - Click **[⬇️ Download Axiom for 26.3](https://cdn.modrinth.com/data/N6n5dqoA/versions/Gm9DhTF6/Axiom-6.1.5-for-MC26.3.jar)** (official file from Moulberry's [Modrinth page](https://modrinth.com/mod/axiom)).
    - In CurseForge, click the **⋮** on the profile and choose **Open Folder**.
-   - Put the downloaded `.jar` file in the **mods** folder.
+   - Drag the downloaded `Axiom-6.1.5-for-MC26.3.jar` into the **mods** folder.
 6. Hit **Play**.
 7. *(Optional)* **Profile picture:** it comes inside the download. Click the **⋮** on the profile, choose **Edit profile**, click the picture, and pick **good-building.png** from the profile's folder (the same folder you opened in step 5).
