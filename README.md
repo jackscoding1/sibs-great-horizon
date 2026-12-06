@@ -59,7 +59,7 @@ A small Minecraft **26.3** building modpack (Fabric 0.20.1) with 26 mods, resour
 
 ## ⬇️ Download
 
-**[AGoodBuildingModpack.zip](https://github.com/jackscoding1/sibs-great-horizon/releases/download/good-building-v1.0.0/AGoodBuildingModpack.zip)**
+**[AGoodBuildingModpack.zip](https://github.com/jackscoding1/sibs-great-horizon/releases/download/good-building-v1.0.1/AGoodBuildingModpack.zip)**
 
 ### What's in it
 - **Building:** Axiom (see step 5 below), Axiom Utilities, Axiom WorldEdit Tools, WorldEdit, Buildprint (schematics & printer)
@@ -75,9 +75,9 @@ A small Minecraft **26.3** building modpack (Fabric 0.20.1) with 26 mods, resour
 2. Open it and go to **Minecraft**.
 3. Click **Create Custom Profile**, then click **Import** and pick the zip you downloaded. Don't unzip it first.
 4. **Keep the CurseForge window open and in front** while it downloads the mods.
-5. **Add Axiom.** It isn't on CurseForge, so it has to be added by hand:
-   - Download the **Fabric 26.3** version from [axiom.moulberry.com](https://axiom.moulberry.com/).
+5. **Add Axiom.** CurseForge only has Axiom up to Minecraft 26.2, and that version crashes on 26.3, so the 26.3 version has to be added by hand:
+   - Download **Axiom for 26.3** from [axiom.moulberry.com](https://axiom.moulberry.com/) (it's the official site from Moulberry, the same person who uploads it to CurseForge).
    - In CurseForge, click the **⋮** on the profile and choose **Open Folder**.
    - Put the downloaded `.jar` file in the **mods** folder.
 6. Hit **Play**.
-7. *(Optional)* To get the profile picture, download [good-building.png](https://github.com/jackscoding1/sibs-great-horizon/raw/main/good-building.png), click the **⋮** on the profile, choose **Edit profile**, and pick the image.
+7. *(Optional)* **Profile picture:** it comes inside the download. Click the **⋮** on the profile, choose **Edit profile**, click the picture, and pick **good-building.png** from the profile's folder (the same folder you opened in step 5).
