@@ -1,3 +1,5 @@
+**Modpacks on this page:** [Sibs Great Horizon](#sibs-great-horizon) · [A Good Building Modpack](#a-good-building-modpack)
+
 # Sibs Great Horizon
 
 Minecraft **1.20.1** modpack (Forge 47.4.28) with about 270 mods.
@@ -45,3 +47,37 @@ In CurseForge, go to **Settings → Minecraft → Java Settings → Allocated Me
 - 32 GB of RAM in the PC → set **8–10 GB**
 
 To check how much RAM a PC has: press **Ctrl + Shift + Esc**, open **Performance → Memory**, and look at the number at the top right.
+
+
+---
+
+# A Good Building Modpack
+
+<img src="good-building.png" width="120" align="right">
+
+A small Minecraft **26.3** building modpack (Fabric 0.20.1) with 26 mods, resource packs and shaders.
+
+## ⬇️ Download
+
+**[AGoodBuildingModpack.zip](https://github.com/jackscoding1/sibs-great-horizon/releases/download/good-building-v1.0.0/AGoodBuildingModpack.zip)**
+
+### What's in it
+- **Building:** Axiom (see step 5 below), Axiom Utilities, Axiom WorldEdit Tools, WorldEdit, Buildprint (schematics & printer)
+- **Performance & visuals:** Sodium, Iris, Bobby (bigger render distance), Fabric API
+- **Camera:** Swivel (free look / orbit camera), Camera Utils, Camerapture
+- **Other:** Essential (play with friends), Custom Crosshair
+- **Shaders:** Complementary Reimagined & Unbound, BSL, Photon, Bliss, Solas
+- **Resource packs:** Fresh Animations, Excalibur, Hearthstitch Beds, Enchantment Glows, Beautiful Enchanted Books, Low On Fire, Slightly Improved Font
+
+## How to install (CurseForge app)
+
+1. Install the [CurseForge app](https://www.curseforge.com/download/app) if you don't have it.
+2. Open it and go to **Minecraft**.
+3. Click **Create Custom Profile**, then click **Import** and pick the zip you downloaded. Don't unzip it first.
+4. **Keep the CurseForge window open and in front** while it downloads the mods.
+5. **Add Axiom.** It isn't on CurseForge, so it has to be added by hand:
+   - Download the **Fabric 26.3** version from [axiom.moulberry.com](https://axiom.moulberry.com/).
+   - In CurseForge, click the **⋮** on the profile and choose **Open Folder**.
+   - Put the downloaded `.jar` file in the **mods** folder.
+6. Hit **Play**.
+7. *(Optional)* To get the profile picture, download [good-building.png](https://github.com/jackscoding1/sibs-great-horizon/raw/main/good-building.png), click the **⋮** on the profile, choose **Edit profile**, and pick the image.
